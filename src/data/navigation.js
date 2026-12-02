@@ -1,0 +1,35 @@
+import {
+  LayoutDashboard,
+  Building2,
+  Server,
+  ShieldAlert,
+  Network,
+  Zap,
+  AlertTriangle,
+  BarChart3,
+  FileText,
+  BookOpen,
+  Users,
+  Settings,
+} from 'lucide-react';
+
+export const navItems = [
+  { label: 'Dashboard', path: '/', icon: LayoutDashboard, section: 'platform' },
+  { label: 'Vendor Monitoring', path: '/vendors', icon: Building2, section: 'platform' },
+  { label: 'Server Monitoring', path: '/servers', icon: Server, section: 'platform' },
+  { label: 'Vulnerability Tracker', path: '/vulnerabilities', icon: ShieldAlert, section: 'platform' },
+  { label: 'Dependency Map', path: '/dependencies', icon: Network, section: 'platform' },
+  { label: 'Attack Impact Simulator', path: '/simulator', icon: Zap, section: 'platform' },
+  {
+    label: 'Security Alerts',
+    path: '/alerts',
+    icon: AlertTriangle,
+    showAlertBadge: true,
+    section: 'platform',
+  },
+  { label: 'Risk Analysis', path: '/risk-analysis', icon: BarChart3, section: 'platform' },
+  { label: 'Reports', path: '/reports', icon: FileText, section: 'platform' },
+  { label: 'Case Studies', path: '/case-studies', icon: BookOpen, section: 'platform' },
+  { label: 'Users', path: '/users', icon: Users, section: 'system', adminOnly: true },
+  { label: 'Settings', path: '/settings', icon: Settings, section: 'system', adminOnly: true },
+];
